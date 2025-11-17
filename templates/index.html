@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<div id="face">
+	<section class="blog-list">
+		{% for page in section.pages %}
+			<section class="blog-item">
+				<a href="{{ page.permalink | safe }}" class="title">{{ page.title }}</a>
+				<time datetime="{{ page.date }}" class="date">{{ page.date | date(format="%Y.%m.%d") }}</time>
+			</section>
+		{% endfor %}
+	</section>
+</div>
+{% endblock content %}
