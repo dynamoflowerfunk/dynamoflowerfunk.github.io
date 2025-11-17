@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+      <title>blog of dynamoflowerfunk</title>
+      <link>https://dynamoflowerfunk.github.io</link>
+      <description></description>
+      <generator>Zola</generator>
+      <language>en</language>
+      <atom:link href="https://dynamoflowerfunk.github.io/rss.xml" rel="self" type="application/rss+xml"/>
+      <lastBuildDate>Thu, 01 Jan 1970 00:00:00 +0000</lastBuildDate>
+      <item>
+          <title>Hello World</title>
+          <pubDate>Thu, 01 Jan 1970 00:00:00 +0000</pubDate>
+          <author>dynamoflowerfunk</author>
+          <link>https://dynamoflowerfunk.github.io/meow/</link>
+          <guid>https://dynamoflowerfunk.github.io/meow/</guid>
+          <description xml:base="https://dynamoflowerfunk.github.io/meow/">&lt;p&gt;Hello World&lt;&#x2F;p&gt;
+</description>
+      </item>
+    </channel>
+</rss>

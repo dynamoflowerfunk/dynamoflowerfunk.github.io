@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+Allow: /
+Sitemap: https://dynamoflowerfunk.github.io/sitemap.xml
